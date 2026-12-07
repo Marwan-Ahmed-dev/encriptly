@@ -4,7 +4,7 @@
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Flutter](https://img.shields.io/badge/Flutter-SDK%20%5E3.10.1-02569B?logo=flutter)
-![AI](https://img.shields.io/badge/AI-Gemini%201.5%20Flash-violet)
+![AI](https://img.shields.io/badge/AI-Gemini%202.5%20Flash-violet)
 
 ---
 
@@ -18,8 +18,8 @@
 
 ### 🤖 Intelligence & Vision
 
-- **AI Assistant**: Leverages Google Gemini 1.5 Flash for advanced cryptanalysis, code analysis, and security advice.
-- **Scan & Decrypt (OCR)**: High-speed text extraction from camera or gallery using Google ML Kit.
+- **AI Assistant**: Leverages Google Gemini 2.5 Flash for advanced cryptanalysis, code analysis, and security advice.
+- **Scan & Decrypt**: Read encrypted payloads from QR codes and barcodes via the device camera or gallery (`mobile_scanner`).
 
 ### 🎮 Gamified Learning
 
@@ -40,7 +40,7 @@
 - **Framework**: [Flutter](https://flutter.dev/) (Dart)
 - **State Management**: [Provider](https://pub.dev/packages/provider)
 - **AI Engine**: [Google Generative AI](https://pub.dev/packages/google_generative_ai)
-- **OCR Engine**: [Google ML Kit](https://pub.dev/packages/google_mlkit_text_recognition)
+- **QR / Barcode**: [mobile_scanner](https://pub.dev/packages/mobile_scanner) & [google_mlkit_barcode_scanning](https://pub.dev/packages/google_mlkit_barcode_scanning)
 - **Animations**: [Animated Text Kit](https://pub.dev/packages/animated_text_kit) & Custom Glassmorphic Shaders
 - **Audio**: [Audioplayers](https://pub.dev/packages/audioplayers) for high-immersion soundscapes.
 
@@ -59,7 +59,7 @@
 1. **Clone the repository**:
 
    ```bash
-   git clone <REPOSITORY_URL_PLACEHOLDER>
+   git clone https://github.com/Marwan-Ahmed-dev/encriptly.git
    cd encriptly
    ```
 2. **Configure Environment Variables**:
@@ -88,7 +88,7 @@ lib/
 ├── core/           # Theme definitions and constants
 ├── models/         # Data models
 ├── providers/      # State management (Provider)
-├── services/       # Business logic (Ciphers, AI, OCR)
+├── services/       # Business logic (Ciphers, AI, history)
 ├── ui/
 │   ├── screens/    # App pages (Home, Playground, etc.)
 │   └── widgets/    # Reusable UI components (Metal Matrix, Scramble)
@@ -97,13 +97,10 @@ lib/
 
 ---
 
-## 🧬 Code Logic & Math
-
-For a deep dive into the mathematical implementation of the ciphers, refer to the [CIPHER_DETAILS.md](CIPHER_DETAILS.md) file.
-
 ## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ---
-![Download Link](https://www.mediafire.com/file/3062y8dq5s1men4/Encriptly.apk/file)
+
+[Download APK](https://www.mediafire.com/file/3062y8dq5s1men4/Encriptly.apk/file)
